@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CPSIN | Collaborative Pharmacovigilance Signal Intelligence Network</title>
+
+    <meta name="description" content="CPSIN is an independent pharmacovigilance research initiative exploring adverse event reporting patterns, network-based analysis and public health signal intelligence using FDA FAERS data.">
+
+    <meta name="author" content="Veera Venkata Suresh Babu Pampana">
+    <meta name="keywords" content="CPSIN, pharmacovigilance, FAERS, drug safety, adverse events, signal detection, drug safety research">
+
+    <meta name="citation_author" content="Pampana, Veera Venkata Suresh Babu">
+    <meta name="citation_title" content="Collaborative Pharmacovigilance Signal Intelligence Network (CPSIN)">
+    
+    <meta name="theme-color" content="#10243a">
+
+    <link rel="canonical" href="https://vpampana.github.io/CPSIN-pharmacovigilance/">
+
+    <style>
+        :root {
+            --navy: #10243a;
+            --blue: #245b83;
+            --light: #f3f7fa;
+            --text: #263746;
+            --muted: #647586;
+            --border: #dce5ec;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            background: var(--light);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+            padding: 22px 8%;
+        }
+
+        .brand {
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .brand span {
+            color: #a9d4ef;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #e3edf5;
+            text-decoration: none;
+            margin-right: 24px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #e7f0f7, #f7fafc);
+            padding: 75px 8%;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-content {
+            max-width: 950px;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            color: var(--navy);
+            font-size: clamp(32px, 5vw, 49px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            max-width: 800px;
+            font-size: 18px;
+            color: #4c6071;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: auto;
+            padding: 48px 24px;
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 27px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--navy);
+        }
+
+        .section-intro {
+            color: var(--muted);
+            max-width: 850px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 25px;
+        }
+
+        .card p {
+            color: var(--muted);
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e9f2f8;
+            color: #245b83;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--blue);
+            color: white;
+            text-decoration: none;
+            padding: 10px 17px;
+            border-radius: 5px;
+            margin: 8px 6px 0 0;
+            font-size: 14px;
+        }
+
+        .button:hover {
+            background: var(--navy);
+        }
+
+        .button.secondary {
+            background: #e9f0f5;
+            color: var(--navy);
+        }
+
+        .profile {
+            background: white;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .notice {
+            background: #edf4f8;
+            border-left: 4px solid var(--blue);
+            padding: 18px 22px;
+            margin-top: 25px;
+            color: #43596b;
+        }
+
+        footer {
+            background: var(--navy);
+            color: #d5e0e9;
+            padding: 30px 8%;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: #b8d9ef;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px 6%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px 14px 4px 0;
+            }
+
+            .hero {
+                padding: 50px 6%;
+            }
+
+            .container {
+                padding: 38px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">CPSIN<span>.</span></div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#researcher">Researcher</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Independent Pharmacovigilance Research</div>
+
+        <h1>Collaborative Pharmacovigilance Signal Intelligence Network</h1>
+
+        <p>
+            Exploring adverse event reporting patterns, drug safety data,
+            network-based relationships and emerging public health signals
+            through computational pharmacovigilance research.
+        </p>
+
+        <a class="button" href="#publications">Explore Publications</a>
+        <a class="button secondary" href="https://orcid.org/0009-0002-1325-4539" target="_blank" rel="noopener">Researcher ORCID</a>
+    </div>
+</section>
+
+<main>
+
+<section class="container" id="about">
+    <h2>About CPSIN</h2>
+
+    <p class="section-intro">
+        The Collaborative Pharmacovigilance Signal Intelligence Network
+        (CPSIN) is an independent research initiative focused on the
+        retrospective exploration of adverse event reporting data and
+        computational approaches to pharmacovigilance signal intelligence.
+    </p>
+
+    <p>
+        The research explores patterns within the United States Food and
+        Drug Administration Adverse Event Reporting System (FAERS), with
+        an emphasis on reporting trends, drug–event relationships,
+        network-based clustering and data availability across reporting
+        periods.
+    </p>
+
+    <div class="notice">
+        CPSIN research is exploratory and retrospective. Its findings
+        should not be interpreted as proof of causality, confirmed safety
+        signals or clinical recommendations.
+    </div>
+</section>
+
+<section class="container" id="research">
+    <h2>Research Areas</h2>
+
+    <p class="section-intro">
+        The project brings together pharmacovigilance concepts and
+        computational analysis to examine public adverse event data.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            <span class="tag">DATA ANALYSIS</span>
+            <h3>FAERS Data Exploration</h3>
+            <p>
+                Retrospective examination of publicly available adverse
+                event reporting data and quarterly reporting patterns.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">COMPUTATIONAL RESEARCH</span>
+            <h3>Network-based Analysis</h3>
+            <p>
+                Exploration of relationships between reported drugs,
+                adverse events and recurring reporting patterns.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">SIGNAL INTELLIGENCE</span>
+            <h3>Pattern Surveillance</h3>
+            <p>
+                Investigating exploratory approaches to identifying
+                emerging patterns across reporting periods.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="profile" id="publications">
+    <div class="container">
+        <h2>Research Publications</h2>
+
+        <p class="section-intro">
+            CPSIN research publications, manuscripts and associated
+            research resources.
+        </p>
+
+        <div class="grid">
+
+            <article class="card">
+                <span class="tag">VERSION 1.0</span>
+
+                <h3>CPSIN: A Collaborative Pharmacovigilance Signal Intelligence Network for Retrospective Exploratory Detection of Emerging Public Health Signals</h3>
+
+                <p>
+                    Initial CPSIN research publication presenting the
+                    research framework and its retrospective exploratory
+                    approach to public health signal detection.
+                </p>
+
+                <p><strong>Publication:</strong> June 2026</p>
+
+                <a class="button"
+                   href="papers/CPSIN-V1/CPSIN_v1_May2026_V_Pampana.pdf"
+                   target="_blank">
+                   Read Manuscript
+                </a>
+
+                <a class="button secondary"
+                   href="papers/CPSIN-V1/README.md">
+                   Publication Details
+                </a>
+            </article>
+
+            <article class="card">
+                <span class="tag">VERSION 2.0</span>
+
+                <h3>CPSIN V2: Network-based Cluster Surveillance in FAERS</h3>
+
+                <p>
+                    A descriptive analysis of quarterly reporting patterns,
+                    data availability and an exploratory five-term pattern.
+                </p>
+
+                <p><strong>Publication:</strong> 22 December 2026</p>
+
+                <p>
+                    <strong>DOI:</strong>
+                    <a href="https://doi.org/10.5281/zenodo.25544260">
+                        10.5281/zenodo.25544260
+                    </a>
+                </p>
+
+                <a class="button"
+                   href="papers/CPSIN-V2/CPSIN_V2_version_2.0_manuscript.pdf"
+                   target="_blank">
+                   Read Manuscript
+                </a>
+
+                <a class="button secondary"
+                   href="https://zenodo.org/records/25544260"
+                   target="_blank" rel="noopener">
+                   Zenodo Record
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="container" id="researcher">
+    <h2>Researcher Profile</h2>
+
+    <div class="card">
+        <h3>Veera Venkata Suresh Babu Pampana</h3>
+
+        <p><strong>Independent Pharmacovigilance Researcher</strong></p>
+
+        <p>
+            M.Pharm | MBA
+        </p>
+
+        <p>
+            Research interests include pharmacovigilance, drug safety,
+            adverse event reporting systems, computational data analysis
+            and exploratory signal detection methodologies.
+        </p>
+
+        <p>
+            <strong>ORCID:</strong>
+            <a href="https://orcid.org/0009-0002-1325-4539"
+               target="_blank" rel="noopener">
+               0009-0002-1325-4539
+            </a>
+        </p>
+    </div>
+</section>
+
+<section class="container">
+    <h2>Research Resources</h2>
+
+    <p>
+        <a href="https://github.com/vpampana/CPSIN-pharmacovigilance"
+           target="_blank" rel="noopener">GitHub Repository</a>
+        |
+        <a href="https://zenodo.org/records/25544260"
+           target="_blank" rel="noopener">CPSIN V2 on Zenodo</a>
+        |
+        <a href="https://orcid.org/0009-0002-1325-4539"
+           target="_blank" rel="noopener">ORCID Researcher Profile</a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p><strong>CPSIN | Collaborative Pharmacovigilance Signal Intelligence Network</strong></p>
+
+    <p>
+        Independent research initiative by Veera Venkata Suresh Babu Pampana.
+    </p>
+
+    <p>
+        © 2026 CPSIN Research. Research content is provided for
+        scientific and educational purposes.
+    </p>
+</footer>
+
+</body>
+</html>
